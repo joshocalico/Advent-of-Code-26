@@ -6,6 +6,9 @@
     "day1:p1": "tsx day1/p1_main.ts",
     "day1:p2": "tsx day1/p2_main.ts",
 
+    "day2:p1": "tsx day2/p1_main.ts",
+    "day2:p2": "tsx day2/p2_main.ts",
+
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
