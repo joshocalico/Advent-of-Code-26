@@ -1,0 +1,28 @@
+{
+  "name": "Advent-of-Code-26",
+  "version": "1.0.0",
+  "description": "AoC Answers",
+  "scripts": {
+    "day1:p1": "tsx day1/p1_main.ts",
+    "day1:p2": "tsx day1/p2_main.ts",
+
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Joshua Steele",
+  "license": "MIT",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.25.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.25.1",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

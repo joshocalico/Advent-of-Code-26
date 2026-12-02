@@ -1,0 +1,1 @@
+export const order = (rec: Record<number, number>) => Object.entries<number>(rec).sort(([_ka, a], [_kb, b]) => a - b)
